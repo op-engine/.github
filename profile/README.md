@@ -18,3 +18,6 @@ OpEngine utilities are composable and single-purpose. They integrate into existi
 ### Getting started
 
 Browse our repositories to find what you need. Each project includes setup instructions, API documentation, and examples.
+
+- [CQRS](https://github.com/op-engine/atomik-cqrs)
+- [WHAT IS CQRS](https://github.com/op-engine/.github/blob/main/cqrs.md)
